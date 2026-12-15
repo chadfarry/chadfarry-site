@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chad Farry</title>
+<meta name="claude:search" content="Personal website for a specialty trades contractor who builds his own AI tools. Sections cover tools he has built, upcoming field notes posts, the software he uses, templates in the works and a work-with-me contact band. Plaster-gray and charcoal bands with a safety-orange accent and an exploded stucco wall illustration, like a contractor's portfolio or landing page.">
+<meta name="description" content="Chad Farry, the contractor who builds with AI. Tools, field notes and templates for specialty subcontractors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efede8,#17181a);--ink:light-dark(#1d1f22,#ecebe6);--mute:light-dark(#55585e,#a9a8a3);--line:light-dark(#d4d1ca,#2e3034);--card:light-dark(#f8f7f4,#1f2023);--dk:light-dark(#23262b,#0e0f10);--dkink:#eceae4;--acc:#ff5b14;--acc2:light-dark(#d94a0b,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px)}h3{font-size:24px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0}.lede{color:var(--mute);max-width:62ch;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#16171a}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;min-height:64px}
+.logo{font:700 24px "Barlow Condensed",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;background:var(--acc);display:inline-block;transform:rotate(45deg)}
+nav a:not(.logo){text-decoration:none;font-weight:500;padding:10px 0}nav a:not(.logo):hover{color:var(--acc2)}
+</style>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top"><i></i>Chad Farry</a>
+<a href="#build">Build</a><a href="#notes">Field Notes</a><a href="#tools">Tools I Use</a><a href="#work">Work with me</a>
+</nav></div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(44px,7vw,80px);line-height:.98}
+.hero h1 span{color:var(--acc2)}
+.hero p{font-size:19px;max-width:34em;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.wall{width:100%;height:auto;display:block}
+.wall .lb{font:600 15px "Barlow Condensed",sans-serif;fill:var(--ink)}
+.wall .ed{fill:light-dark(#8a857b,#0b0c0d)}
+.wall .ai{fill:var(--acc);fill-opacity:.16;stroke:var(--acc);stroke-width:2}
+.wall .nd{fill:var(--acc)}.wall .wire{stroke:var(--acc);stroke-width:1.6}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<section id="top" style="padding-bottom:clamp(40px,6vw,72px)"><div class="wrap hero">
+<div>
+<h1>The contractor who <span>builds with AI.</span></h1>
+<p>I'm Chad Farry. I run operations at a family-owned lath, plaster and stucco subcontractor in Southern California, and I build our tools myself with AI: change orders, schedules, estimates, all the paperwork nobody got into the trades for. This is where I show how, so other subs can do the same.</p>
+<div class="cta"><a class="btn p" href="#build">See what I've built</a><a class="btn" href="#notes">Get the Field Notes</a></div>
+</div>
+<svg class="wall" viewBox="-20 -10 640 540" role="img" aria-label="Exploded three-coat stucco wall assembly, from framing to finish coat, with an AI layer added on the front">
+<defs>
+<pattern id="lath" width="12" height="7" patternUnits="userSpaceOnUse" patternTransform="skewY(-26.57)"><path d="M0 3.5 6 0 12 3.5 6 7Z" fill="none" stroke="#5f6166" stroke-width="1.2"/></pattern>
+<pattern id="scr" width="10" height="7" patternUnits="userSpaceOnUse" patternTransform="skewY(-26.57)"><path d="M0 3.5H10" stroke="#7d7970" stroke-width="1.4"/></pattern>
+<pattern id="osb" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="skewY(-26.57)"><rect width="9" height="9" fill="#d3ad6c"/><path d="M1 2h4M5 6h3M2 7h2" stroke="#b58a46" stroke-width="1.3"/></pattern>
+<pattern id="wrb" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="skewY(-26.57)"><rect width="40" height="40" fill="#bfb6a3"/><path d="M0 20H40" stroke="#a69c86" stroke-width="2"/></pattern>
+<polygon id="pn" points="0,60 120,0 120,300 0,360"/>
+<polygon id="eg" points="0,60 -9,65 -9,365 0,360"/>
+</defs>
+<g transform="translate(0,40)"><use href="#eg" class="ed"/><use href="#pn" fill="#e2c48e"/>
+<polygon points="6,57 18,51 18,351 6,357" fill="#b88b4a"/><polygon points="54,33 66,27 66,327 54,333" fill="#b88b4a"/><polygon points="102,9 114,3 114,303 102,309" fill="#b88b4a"/>
+<text class="lb" transform="translate(4,48) rotate(-26.57)">Framing</text></g>
+<g transform="translate(62,54)"><use href="#eg" class="ed"/><use href="#pn" fill="url(#osb)"/><text class="lb" transform="translate(4,48) rotate(-26.57)">Sheathing</text></g>
+<g transform="translate(124,68)"><use href="#eg" class="ed"/><use href="#pn" fill="url(#wrb)"/><text class="lb" transform="translate(4,48) rotate(-26.57)">2 layers WRB</text></g>
+<g transform="translate(186,82)"><use href="#eg" class="ed"/><use href="#pn" fill="#c9cacc"/><use href="#pn" fill="url(#lath)"/><text class="lb" transform="translate(4,48) rotate(-26.57)">Metal lath</text></g>
+<g transform="translate(248,96)"><use href="#eg" class="ed"/><use href="#pn" fill="#a9a59c"/><use href="#pn" fill="url(#scr)"/><text class="lb" transform="translate(4,48) rotate(-26.57)">Scratch coat</text></g>
+<g transform="translate(310,110)"><use href="#eg" class="ed"/><use href="#pn" fill="#c3beb3"/><text class="lb" transform="translate(4,48) rotate(-26.57)">Brown coat</text></g>
+<g transform="translate(372,124)"><use href="#eg" class="ed"/><use href="#pn" fill="#ecdcc0"/><text class="lb" transform="translate(4,48) rotate(-26.57)">Finish coat</text></g>
+<g transform="translate(450,138)"><use href="#pn" class="ai"/>
+<path class="wire" d="M30 110 L60 140 L90 112 M60 140 L60 200 L28 232 M60 200 L94 222 L94 270 M28 232 L28 290"/>
+<circle class="nd" cx="30" cy="110" r="6"/><circle class="nd" cx="90" cy="112" r="6"/><circle class="nd" cx="60" cy="140" r="7"/><circle class="nd" cx="60" cy="200" r="7"/><circle class="nd" cx="28" cy="232" r="6"/><circle class="nd" cx="94" cy="222" r="6"/><circle class="nd" cx="94" cy="270" r="6"/><circle class="nd" cx="28" cy="290" r="6"/>
+<text class="lb" transform="translate(4,48) rotate(-26.57)" style="fill:var(--acc2)">+ the AI layer</text></g>
+</svg>
+</div></section>
+
+<style>
+#build{background:var(--dk);color:var(--dkink)}
+#build .lede{color:#b9b8b2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:36px}
+.pj{border:1px solid #3a3d43;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:12px;background:#ffffff08}
+.pj dl{margin:0;display:grid;gap:10px}.pj dt{font-weight:600;color:var(--acc)}.pj dd{margin:0;color:#d6d5cf}
+.tag{font-size:14px;color:#a3a29c;margin-top:auto;padding-top:8px;border-top:1px solid #3a3d43}
+</style>
+<section id="build"><div class="wrap">
+<h2>Things I've built for my own shop</h2>
+<p class="lede">Real tools, used on real jobs every week. Full write-ups with screenshots are on the way, with client and job details scrubbed.</p>
+<div class="grid">
+<article class="pj"><h3>Change order builder</h3><dl><dt>The problem</dt><dd>Pricing a COR meant digging through field tickets, receipts and overtime rules, one job at a time.</dd><dt>What I built</dt><dd>A workflow that turns signed tickets and receipts into a priced change order on our template, with OT, Saturday and holiday rates applied and the backup attached.</dd></dl><div class="tag">Claude · Word · Google Drive · write-up coming</div></article>
+<article class="pj"><h3>Duration estimator</h3><dl><dt>The problem</dt><dd>Schedules that count calendar days instead of the days a crew can actually work.</dd><dt>What I built</dt><dd>A tool that figures job durations in working days, with weekends and holidays handled, so a schedule starts from real numbers.</dd></dl><div class="tag">React · write-up coming</div></article>
+<article class="pj"><h3>Internal tools hub</h3><dl><dt>The problem</dt><dd>Office tools scattered across spreadsheets, bookmarks and people's heads.</dd><dt>What I built</dt><dd>One home for our internal web tools, built in React and hosted for free on GitHub Pages.</dd></dl><div class="tag">React · GitHub Pages · write-up coming</div></article>
+<article class="pj"><h3>AI paperwork workflows</h3><dl><dt>The problem</dt><dd>The same PE and PM questions, notices and letters, rewritten from scratch every time.</dd><dt>What I built</dt><dd>A playbook of standard replies plus AI workflows that draft responses, preliminary notices and other repeat paperwork from it.</dd></dl><div class="tag">Claude · Google Docs · write-up coming</div></article>
+</div></div></section>
+
+<style>
+.notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px)}
+.post{display:grid;gap:4px;padding:20px 0;border-top:1px solid var(--line)}.post:last-child{border-bottom:1px solid var(--line)}
+.post b{font-size:14px;font-weight:600;color:var(--acc2)}.post h3{font-size:26px}.post p{margin:0;color:var(--mute)}
+.sub{margin-top:28px;padding:22px;border-radius:6px;background:var(--card);border:1px solid var(--line)}
+.sub p{margin:0 0 14px}.sub code{font:600 17px Barlow,sans-serif;color:var(--acc2)}
+@media(max-width:860px){.notes{grid-template-columns:1fr}}
+</style>
+<section id="notes"><div class="wrap notes">
+<div>
+<h2>Field Notes</h2>
+<p class="lede">Short, practical posts pulled from real situations on the job: one problem, how I handled it, and what you can copy.</p>
+<div class="sub"><p>Field Notes is going out by email soon. Want on the list? Send a note to <code>chad@chadfarry.com</code> with "Field Notes" in the subject.</p><a class="btn p" href="mailto:chad@chadfarry.com?subject=Field%20Notes">Email me to subscribe</a></div>
+</div>
+<div>
+<div class="post"><b>Pricing · coming soon</b><h3>How I price a change order in 5 minutes with AI</h3><p>From signed ticket to a priced COR without retyping a thing.</p></div>
+<div class="post"><b>Materials · coming soon</b><h3>Why acrylic, not conventional stucco, on modular buildings</h3><p>What changes when the building gets trucked down the freeway after you finish it.</p></div>
+<div class="post"><b>Code and specs · coming soon</b><h3>Double-back method: what the code and TSIB actually say</h3><p>Cutting through the jobsite folklore with the actual language.</p></div>
+<div class="post"><b>AI stack · coming soon</b><h3>Our AI stack for a 50-person subcontractor</h3><p>What we use, what it costs, and what we tried and dropped.</p></div>
+</div>
+</div></section>
+
+<style>
+#tools{border-top:1px solid var(--line)}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 28px;margin-top:32px}
+.tl div{padding:18px 0;border-top:3px solid var(--ink)}
+.tl h3{font-size:24px}.tl p{margin:6px 0 0;color:var(--mute)}
+.shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:28px}
+.shop div{background:var(--card);border:1px dashed var(--mute);border-radius:6px;padding:20px}
+.shop h3{font-size:22px}.shop p{margin:6px 0 0;color:var(--mute);font-size:16px}
+</style>
+<section id="tools"><div class="wrap">
+<h2>Tools I use</h2>
+<p class="lede">The stack that runs the office side of a specialty sub. I only list what I actually use.</p>
+<div class="tl">
+<div><h3>Claude</h3><p>Drafting, pricing, building tools. Most of what's on this site started here.</p></div>
+<div><h3>Google Workspace</h3><p>Docs, Sheets, Drive and Gmail hold the whole office together.</p></div>
+<div><h3>GitHub Pages</h3><p>Free hosting for our internal tools, and for this site.</p></div>
+<div><h3>React</h3><p>What the internal tools are built in, with AI writing most of the code.</p></div>
+</div>
+<h2 style="margin-top:clamp(56px,7vw,80px)">Templates in the works</h2>
+<p class="lede">Generic, ready-to-use versions of the documents I lean on every week.</p>
+<div class="shop">
+<div><h3>Boilerplate response pack</h3><p>Replies to common PE and PM issues: curing, rib lath, elastomeric paint, custom colors, crack disclaimers.</p></div>
+<div><h3>COR and T&amp;M pricing sheet</h3><p>A spreadsheet that prices extra work with labor, OT and materials built in.</p></div>
+<div><h3>Prompt pack for estimators and PMs</h3><p>The prompts I actually use for takeoffs, correspondence and change orders.</p></div>
+<div><h3>Subcontractor AI Starter Kit</h3><p>All of the above in one bundle.</p></div>
+</div>
+</div></section>
+
+<style>
+#work{background:var(--acc);color:#16171a}
+.wk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.wk p{font-size:19px;max-width:36em;margin:16px 0 0}
+.wk .btn{background:#16171a;color:#fff;border-color:#16171a}
+.mail{font:700 clamp(24px,3.4vw,34px) "Barlow Condensed",sans-serif;display:block;margin-bottom:14px;overflow-wrap:anywhere}
+@media(max-width:860px){.wk{grid-template-columns:1fr}}
+</style>
+<section id="work"><div class="wrap wk">
+<div><h2>Want this set up in your shop?</h2><p>I help specialty subcontractors put AI to work on change orders, PM correspondence, estimating and the paperwork in between. If you run a trade business and want to see what's possible, send me a note.</p></div>
+<div><span class="mail">chad@chadfarry.com</span><a class="btn" href="mailto:chad@chadfarry.com?subject=Working%20together">Email me</a></div>
+</div></section>
+
+<style>
+footer{background:var(--dk);color:#b9b8b2;padding:28px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<footer><div class="wrap"><span>© 2026 Chad Farry · Southern California</span><span>Built with AI. Hosted for free.</span></div></footer>
+
+</body>
+</html>
